@@ -1,0 +1,51 @@
+# OS系
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ビルド成果物
+dist/
+build/
+.next/
+out/
+
+# 環境変数（機密情報）
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# エディタ・IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ログ
+logs/
+*.log
+
+# キャッシュ
+.cache/
+.parcel-cache/
+.turbo/
+
+# テスト
+coverage/
+.nyc_output/
+
+# その他
+*.tgz
+*.zip
