@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ryousuke Studio - クリエイティブなデジタル体験を創造するスタジオ。Web制作・UI/UXデザイン・ブランディングを提供します。" />
+  <title>Ryousuke Studio | Creative Digital Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ナビゲーション -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#hero" class="nav__logo" id="nav-logo">
+        <span class="logo-bracket">[</span>RS<span class="logo-bracket">]</span>
+      </a>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about" class="nav__link" id="nav-about">About</a></li>
+        <li><a href="#services" class="nav__link" id="nav-services">Services</a></li>
+        <li><a href="#works" class="nav__link" id="nav-works">Works</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta" id="nav-contact">Contact</a></li>
+      </ul>
+      <button class="nav__toggle" id="nav-toggle" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ヒーローセクション -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__grid"></div>
+    </div>
+    <div class="container hero__content">
+      <div class="hero__badge" id="hero-badge">✦ Creative Digital Studio</div>
+      <h1 class="hero__title" id="hero-title">
+        We Craft<br />
+        <span class="hero__title--gradient">Digital</span><br />
+        Experiences
+      </h1>
+      <p class="hero__desc" id="hero-desc">
+        アイデアをデジタルの形に。<br />
+        Webデザインからブランディングまで、<br />
+        あなたのビジョンを世界へ届けます。
+      </p>
+      <div class="hero__actions">
+        <a href="#works" class="btn btn--primary" id="hero-btn-works">Works を見る</a>
+        <a href="#contact" class="btn btn--ghost" id="hero-btn-contact">お問い合わせ</a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <span class="hero__stat-num" id="stat-projects">50+</span>
+          <span class="hero__stat-label">Projects</span>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-num" id="stat-clients">30+</span>
+          <span class="hero__stat-label">Clients</span>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-num" id="stat-years">5+</span>
+          <span class="hero__stat-label">Years</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll" id="hero-scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Aboutセクション -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">About</span>
+        <h2 class="section__title">私たちについて</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__visual" id="about-visual">
+          <div class="about__img-wrap">
+            <div class="about__img-inner">
+              <div class="about__shape"></div>
+              <div class="about__initials">RS</div>
+            </div>
+          </div>
+          <div class="about__tag about__tag--1">🎨 Design First</div>
+          <div class="about__tag about__tag--2">⚡ Fast Delivery</div>
+        </div>
+        <div class="about__text" id="about-text">
+          <p class="about__lead">
+            Ryousuke Studio は、<strong>デザインとテクノロジーの融合</strong>を追求するクリエイティブスタジオです。
+          </p>
+          <p class="about__body">
+            単なるWeb制作にとどまらず、ブランドの本質を見極め、
+            ユーザーの心に響くデジタル体験を設計します。
+            クライアントのビジョンを深く理解し、戦略的かつ美しい形で具現化することが私たちの使命です。
+          </p>
+          <ul class="about__values">
+            <li id="value-1"><span class="about__value-icon">✦</span> 美しさと機能性の両立</li>
+            <li id="value-2"><span class="about__value-icon">✦</span> ユーザー中心のデザイン思考</li>
+            <li id="value-3"><span class="about__value-icon">✦</span> 透明性のある制作プロセス</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- サービスセクション -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Services</span>
+        <h2 class="section__title">提供サービス</h2>
+      </div>
+      <div class="services__grid">
+        <div class="service-card" id="service-web">
+          <div class="service-card__icon">🌐</div>
+          <h3 class="service-card__title">Web Design & Development</h3>
+          <p class="service-card__desc">レスポンシブ対応の高品質なWebサイトを設計・開発。パフォーマンスとデザインを両立します。</p>
+          <div class="service-card__tags">
+            <span>HTML/CSS</span><span>JavaScript</span><span>React</span>
+          </div>
+        </div>
+        <div class="service-card service-card--featured" id="service-ui">
+          <div class="service-card__badge">Popular</div>
+          <div class="service-card__icon">✏️</div>
+          <h3 class="service-card__title">UI/UX Design</h3>
+          <p class="service-card__desc">ユーザーリサーチから始まり、ワイヤーフレーム、プロトタイプ、最終デザインまで一貫して担当。</p>
+          <div class="service-card__tags">
+            <span>Figma</span><span>Prototyping</span><span>UX Research</span>
+          </div>
+        </div>
+        <div class="service-card" id="service-brand">
+          <div class="service-card__icon">💎</div>
+          <h3 class="service-card__title">Branding</h3>
+          <p class="service-card__desc">ロゴデザインからブランドガイドラインまで、一貫したブランドアイデンティティを構築します。</p>
+          <div class="service-card__tags">
+            <span>Logo</span><span>Identity</span><span>Guidelines</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Worksセクション -->
+  <section class="works section" id="works">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Works</span>
+        <h2 class="section__title">制作実績</h2>
+      </div>
+      <div class="works__grid">
+        <div class="work-card" id="work-1">
+          <div class="work-card__img work-card__img--1">
+            <div class="work-card__overlay">
+              <span class="work-card__view">View Project →</span>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <span class="work-card__cat">Web Design</span>
+            <h3 class="work-card__title">E-Commerce Platform</h3>
+          </div>
+        </div>
+        <div class="work-card work-card--tall" id="work-2">
+          <div class="work-card__img work-card__img--2">
+            <div class="work-card__overlay">
+              <span class="work-card__view">View Project →</span>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <span class="work-card__cat">UI/UX</span>
+            <h3 class="work-card__title">SaaS Dashboard</h3>
+          </div>
+        </div>
+        <div class="work-card" id="work-3">
+          <div class="work-card__img work-card__img--3">
+            <div class="work-card__overlay">
+              <span class="work-card__view">View Project →</span>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <span class="work-card__cat">Branding</span>
+            <h3 class="work-card__title">Brand Identity</h3>
+          </div>
+        </div>
+        <div class="work-card" id="work-4">
+          <div class="work-card__img work-card__img--4">
+            <div class="work-card__overlay">
+              <span class="work-card__view">View Project →</span>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <span class="work-card__cat">Web Development</span>
+            <h3 class="work-card__title">Portfolio Site</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contactセクション -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="contact__orb"></div>
+        <div class="section__header">
+          <span class="section__tag">Contact</span>
+          <h2 class="section__title">お問い合わせ</h2>
+        </div>
+        <p class="contact__lead">プロジェクトのご相談はお気軽にどうぞ。<br />2営業日以内にご返信いたします。</p>
+        <form class="contact__form" id="contact-form" novalidate>
+          <div class="form__row">
+            <div class="form__group">
+              <label class="form__label" for="form-name">お名前</label>
+              <input class="form__input" type="text" id="form-name" name="name" placeholder="山田 太郎" required />
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="form-email">メールアドレス</label>
+              <input class="form__input" type="email" id="form-email" name="email" placeholder="hello@example.com" required />
+            </div>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="form-subject">件名</label>
+            <input class="form__input" type="text" id="form-subject" name="subject" placeholder="Webサイト制作のご依頼" />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="form-message">メッセージ</label>
+            <textarea class="form__input form__textarea" id="form-message" name="message" rows="5" placeholder="プロジェクトの詳細をお聞かせください..." required></textarea>
+          </div>
+          <button class="btn btn--primary btn--full" type="submit" id="form-submit">送信する</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer class="footer" id="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="nav__logo"><span class="logo-bracket">[</span>RS<span class="logo-bracket">]</span></a>
+        <p>Crafting digital experiences<br />that inspire and engage.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#about" id="footer-about">About</a>
+        <a href="#services" id="footer-services">Services</a>
+        <a href="#works" id="footer-works">Works</a>
+        <a href="#contact" id="footer-contact">Contact</a>
+      </div>
+      <div class="footer__copy">
+        <p>© 2026 Ryousuke Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
